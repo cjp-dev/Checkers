@@ -12,6 +12,7 @@ on:
       - 'Images/**'
       - 'external/GameShell'
       - 'external/GameShell/**'
+      - 'global.json'
       - '.gitmodules'
       - '.github/workflows/azure-static-web-apps.yml'
   workflow_dispatch:
